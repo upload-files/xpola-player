@@ -1,746 +1,507 @@
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Quran karem (FM)
+#EXTM3U
+#EXTINF:0 CUID="1" tvg-name="Quran karem (FM)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",Quran karem (FM)
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", السعودية قرأن كريم 
+#EXTINF:0 CUID="2" tvg-name="السعودية قرأن كريم" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",السعودية قرأن كريم
 https://win.holol.com/live/quran/chunklist_w98804648.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-QURAN AL-KAREEM TV
+#EXTINF:0 CUID="3" tvg-name="AL-QURAN AL-KAREEM TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",AL-QURAN AL-KAREEM TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Quran Kareem QATAR
+#EXTINF:0 CUID="4" tvg-name="Quran Kareem QATAR" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",Quran Kareem QATAR
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", Quran Kareem shariqa
-https://live.kwikmotion.com:443/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",shariqa Quran (FM)
+#EXTINF:0 CUID="5" tvg-name="Quran Kareem shariqa" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",Quran Kareem shariqa
+https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8
+#EXTINF:0 CUID="6" tvg-name="shariqa Quran (FM)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",shariqa Quran (FM)
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Quran karem Bahrain
-https://5c7b683162943.streamlock.net:443/live/ngrp:bahrainquran_all/chunklist_w159007952_b2487000.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",السنة النبوية أحاديث
+#EXTINF:0 CUID="7" tvg-name="Quran karem Bahrain" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",Quran karem Bahrain
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w159007952_b2487000.m3u8
+#EXTINF:0 CUID="8" tvg-name="السنة النبوية أحاديث" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",السنة النبوية أحاديث
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8#9758435e4fb1ea9b0b30b46b6df67fc7d3fcbd3cc51d66190bf504360018eb41
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",إقرأ
+#EXTINF:0 CUID="9" tvg-name="إقرأ" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",إقرأ
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",إقرأ قرأن كريم
+#EXTINF:0 CUID="10" tvg-name="إقرأ قرأن كريم" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",إقرأ قرأن كريم
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",مكة
+#EXTINF:0 CUID="11" tvg-name="مكة" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",مكة
 https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",سعد الغامدي
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/704954.ts
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ماهر المعيقلي
+#EXTINF:0 CUID="12" tvg-name="سعد الغامدي" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",سعد الغامدي
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/66506.ts
+#EXTINF:0 CUID="13" tvg-name="ماهر المعيقلي" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",ماهر المعيقلي
 https://serverkw.quran-uni.com:8014/;*.mp3
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", القارئ السديسي
+#EXTINF:0 CUID="14" tvg-name="القارئ السديسي" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",القارئ السديسي
 https://shd-amg-fast.edgenextcdn.net/tx016/720p-d/index.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", السعودية قرأن كريم 360
+#EXTINF:0 CUID="15" tvg-name="السعودية قرأن كريم 360" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",السعودية قرأن كريم 360
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",مكة
+#EXTINF:0 CUID="16" tvg-name="مكة" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",مكة
 https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",السنة النبوية (FM)
+#EXTINF:0 CUID="17" tvg-name="السنة النبوية (FM)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",السنة النبوية (FM)
 https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",سورة البقرة
+#EXTINF:0 CUID="18" tvg-name="سورة البقرة" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",سورة البقرة
 https://server8.mp3quran.net/frs_a/002.mp3
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-MAJID Quran kareem
-https://edge66.magictvbox.com/liveApple/al_majd/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="الإسلاميات" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",nables quran
+#EXTINF:0 CUID="19" tvg-name="AL-MAJID Quran kareem" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",AL-MAJID Quran kareem
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/1463.ts
+#EXTINF:0 CUID="20" tvg-name="nables quran" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",nables quran
 http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_1
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9673.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_2
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9670.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_LOW_3
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9674.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_LOW_4
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/831755.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_LOW_5
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/831752.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_LOW_6
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/167704.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_LOW_7
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/123176.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_LOW_8
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/123169.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_LOW_9
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/123167.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN FTA
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9626.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN sports NEWS
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9627.ts
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_SPORT_ENGLISH_1
-http://supaapp.xyz:8080/462738737337/352672622626/319425
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_SPORT_ENGLISH_2
-http://supaapp.xyz:8080/462738737337/352672622626/319426
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_NEWS-sports
-https://live.kwikmotion.com/bein1live/bein1.smil/bein1publish/bein1_source/chunks.m3u8
-#EXTINF:-1 group-title="Bein" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",bein_Xtra_1
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78806
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",bein Global_FHD_FTA
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/231677
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Bein sports 1
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9671.ts
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Bein sports 2
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9667.ts
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Bein sports 3
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9663.ts
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Bein sports 4
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9659.ts
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Bein sports 5
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9655.ts
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Bein sports 6
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9651.ts
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Bein sports 7
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9647.ts
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Bein sports 8
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/9644.ts
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Bein sports 9
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/123167.ts
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN_English_1
-http://199.115.193.116:80/90040798278941/90040798278941/8260
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",HANI SPORT English-1
-http://portal5458.com:8080/live/jQe3M4UsqU/3552914751/12554.ts
-#EXTINF:-1 group-title="Bein koora" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",(HANI IPTV)    
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/166015
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AD SPORT 1 
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5053.ts
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AD SPORT 2 
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5052.ts
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",DUBAI SPORT 2
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/740
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",DUBAI SPORT 1
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230823
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",DUBAI SPORT 3 
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/42994
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN MMN
-http://mmn.mypsx.net:1935/live/mmnhdsport/playlist.m3u8
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KASS 2
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/52508
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KASS 3
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/53840
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KASS 4
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/53841
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Al-Kass 5
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/159120
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KASS 1
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/52507
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",onTIME SPORT max
-http://ar.ycncdn.online/live/007000/index.m3u8
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",OMAN SPORTS
-https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Shariqa SPORTS
-http://core.itsall.pro:80/megapeer/PQubhxj8KGGKSLPAKS/250190
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",KUWAIT SPORT 1
-https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",KUWAIT SPORT 2
-https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",onTIME_SPORT
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230805
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", JORDAN _SPORT 2
-https://jrtv-live.ercdn.net/learning2/learning2.m3u8
-#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Nile SPORT
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230810
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",SPORTS-one-2
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",DD SPORTS
-https://m3u.tvcluboficial.com/free/ReachBot/Kip/312.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",SPORTS-ONE-1
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",sportsMATCH_1
-http://cdntv.online/low/9mlxywika2/55.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",sportsMATCH_2
-http://cdntv.online/low/9mlxywika2/56.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MAX SPORT 1
-http://77.46.130.252:99/maxsport1
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MAX SPORT 2
-http://77.46.130.252:99/maxsport2
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MAX SPORT 3
-http://77.46.130.252:99/maxsport3
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MAX SPORT 4
-http://77.46.130.252:99/maxsport4
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",5SPORTS
-http://core.itsall.pro:80/megapeer/PQubhxj8KGGKSLPAKS/97255
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",arena_SPORTS p1
-http://newtv.exyutv.info:836/live?cId=124&uid=26&deviceUser=ThDHCuCF1sxaeeWy&devicePass=wBzAHxsXkUcm8Dh6
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",arena-sport_p2
-http://newtv.exyutv.info:836/live?cId=125&uid=26&deviceUser=ThDHCuCF1sxaeeWy&devicePass=wBzAHxsXkUcm8Dh6
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",5SPORTS
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",5plus_sport
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",5_GOLD_SPORT
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",5_star_sport
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",5-sports-4K
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",sports 3
-http://185.132.134.159/sport3/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",sports 4
-http://185.132.134.159/sport4/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",5sports
-http://185.132.134.159/sport5/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",sports_6
-http://185.132.134.159/sport6/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",PREMIERSPORTS1
-https://7pal.short.gy/prsport1
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",PREMIERSPORTS2
-https://7pal.short.gy/prsport2
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Sky LA LIGA
-http://181.78.106.127:9000/play/ca030/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Sky premier League
-https://7pal.short.gy/ssportspl
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",polsat sport1
-http://45.87.35.12:7054/stream
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",polsat sport2
-http://45.87.35.12:7036/stream
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",polsat sport3
-http://45.87.35.12:7053/stream
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", polsat sport fight
-http://45.87.35.12:7062/stream
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Nova sport
-http://85.11.144.6:6060/play/a09g/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Diema sport1
-http://213.169.39.30:5134
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Diema sport2
-http://213.169.39.30:5136/
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Diema sport3
-http://213.169.39.30:5216
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",NOVA SPORTS
-http://213.169.39.30:5102
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Nova sport 1
-http://176.116.105.82/Nova_Sport1_HD/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Nova sport 2
-http://176.116.105.82/NovaSport2_HD/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Nova sport 3
-http://176.116.105.82/NovaSport3_HD/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",nova sport prime
-http://mitvpro.online:88/M0nxKgtmbcCVeEU/VtOEEafZDownvkv/286526
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Setanta sport1
-https://vod.splay.uz/live_splay/original/Setanta1HD/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Setanta sport2
-https://vod.splay.uz/live_splay/original/Setanta2HD/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",sport ultimate
-https://s07.watcher.uz/161/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjcwMTc3LCJsb2dpbiI6InR2LTI3MDE3NyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNjUwMjgzMDI3fQ.LadLj4b6plIxTGCWntQQqsQGZ3R9EsvwhaXQd1sur2g%3A15
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Match
-http://185.46.16.239:8000/Match_TV
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Match sd
-http://tv.tuva.ru:8080/machtv/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Match HD
-https://bl.video.matchtv.ru/media/playlist/free_d46d0cf1712c0542ec7fd4f0808f600a_hd/17_89756005/1080/e6bef86de8a133cd7b27deb040758a00/4796141934.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",match 1 HD
-http://31.148.48.15:80/Match_Futbol_1_HD/index.m3u8?token=test
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MATCH 1 SD
-http://193.25.8.59:8000/fut
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",match 1 sd
-http://185.58.205.1:4022/udp/224.0.91.65:1234
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MATCH 2 HD
-http://31.148.48.15/Match_Futbol_2_HD/index.m3u8
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",match 2 SD
-http://185.58.205.1:4022/udp/224.0.91.66:1234
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MATCH 3 SD
-http://193.25.8.59:8000/fut3
-#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",match 3 sd
-http://185.57.68.33:8091/110/playlist.m3u8#EXTINF:-1 group-title="sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MATCH 3 SD
-http://185.58.205.1:4022/udp/224.0.91.67:1234
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", Jordan_sport_HD
-https://jrtv-live.ercdn.net/jordansporthd/jordansporthd_1080p.m3u8?st=EvPopkmOxsE7TFhcP1oPyw&e=1738843638&P=Browser&C=undefinedBrowser&D=Mobile&CT=
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN--SPORTS_5ª
-http://82.39.115.26:3000/live/5.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",OMAN_Sports
-https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",canal + France
-http://151.80.18.177:86/Canal+_sport_HD/index.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN--SPORTS_1ª
-http://82.39.115.26:3000/live/1.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN--SPORTS_2ª
-http://82.39.115.26:3000/live/2.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN--SPORTS_4ª
-http://82.39.115.26:3000/live/4.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BEIN--SPORTS_3ª
-http://82.39.115.26:3000/live/3.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الفجر2
-https://cdnfest.com/ftv2-720p/video.m3u8?token=2ZRvum5RxIweG3
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الفجر3
-https://cdnfest.com/ftv3-1080p/video.m3u8?token=2ZRvum5RxIweG3
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الفجر4
-https://cdnfest.com/ftv4-720p/video.m3u8?token=2ZRvum5RxIweG3
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-Fjer-5
-https://cdnfest.com/ftv5-1080p/video.m3u8?token=2ZRvum5RxIweG3
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",match_alpha
-http://194.143.148.28:8080/MatchArena/index.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ابوظبي الرياضية1
-https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/abudhabi_sports_1/abudhabi_sports_1_hls_nd/index_sp1_video_enc_1080p25.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ابوظبي الرياضية2
-https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/abudhabi_sports_2/abudhabi_sports_2_hls_nd/index_sp2_video_enc_1080p25.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Thammnyh 1_4K
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/4119.ts
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Thammnyh 2_4K
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/4120.ts
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", Thammnyh 3_4K
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6035.ts
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",STARZPLAY_SPORTS_1 ʰᵉᵛᶜ
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/4040.ts
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",thammniya sport sd1
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6036.ts
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", thammniya sport sd2
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6037.ts
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", thammniya sport sd3
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6035.ts
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",دبي الرياضية1
-https://dmidspta.cdn.mgmlcdn.com/dubaisports/smil:dubaisports.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",دبي الرياضية2
-https://dmitwlvvll.cdn.mgmlcdn.com/dubaisportshd/smil:dubaisportshd.smil/chunklist.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",دبي الرياضية3
-https://dmitwlvvll.cdn.mgmlcdn.com/dubaisportshd5/smil:dubaisportshd5.smil/chunklist.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC-ACTION-sports_HD
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/835625.ts
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",persianas sports_2
-https://pepsi.abntv.live/hls/4spstream.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",trace sports
-https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",LALIGA Classic
-https://d71gqtnep83vb.cloudfront.net/gol_classics/gol_classics.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Real MadridTV
-https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",IRiB Sports9
-https://lenz.splus.ir/PLTV/88888888/224/3221226845/1.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", الشارقة سبورت 1
-https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/smc4sportspublish/smc4tv_source/chunks.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", Kuwait sports
-https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", Kuwait Sport Plus
-https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",football TJ
-https://live.teleradiocom.tj/8/3m.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",VarzishTV_TJ
-https://live.teleradiocom.tj/5/3m.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",klikboxing
-http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5417a212ff9fba68282fbf5e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28f178-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=df3ca9c7-d700-4719-be3f-74dd169206f8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",FiFA_PLUS
-https://shls-live-enc.edgenextcdn.net/out/v1/b0e399f5d80a4f5a84167830f4baea38/index_9.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Špõřţś
-http://88.212.15.27/live/test_rtvs_sport_hevc/playlist.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",premier1
-http://cdn4.skygo.mn/live/disk1/SPSPrime/HLS-FTA/SPSPrime.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",premier2
-https://cdn4.skygo.mn/live/disk1/SPSPlay/HLS-FTA/SPSPlay.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",premier3
-https://cdn4.skygo.mn/live/disk1/SPSNational/HLSv3-FTA/SPSNational.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",premier4
-http://cdn4.skygo.mn/live/disk1/SPSFight/HLS-FTA/SPSFight.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",premier5
-http://cdn4.skygo.mn/live/disk1/SPSPlus/HLS-FTA/SPSPlus.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",persiana FiGHT_TV
-https://fighthls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",PROSPORTS 
-https://proshls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",persiana sports 1
-https://spstr.abntv.live/hls/psstream.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",persiana sports 2
-https://pepsi.abntv.live/hls/4spstream.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",persiana sports 3
-https://pepsi3.abntv.live/hls/psp3.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",persiana sports 4
-https://pepsi4.abntv.live/hls/psp4.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",persiana FiGHT_TV
-https://fighthls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-Araby-720
-https://live.kwikmotion.com/alaraby1live/alaraby_abr/alaraby1publish/alaraby1_720p/chunks.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Al-Jazeera FHD
-https://live-hls-web-aja-fa.thehlive.com/AJA/01.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الجزيرة مباشر
-https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", العربية
-https://live.alarabiya.net:443/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",سكاي نيوز
-https://stream.skynewsarabia.com/hls/sna.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", العربية الحدث
-http://av.alarabiya.net/alarabiapublish/alhadath_720p/playlist.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-JAZEERA-LOW
-https://live-hls-web-aja-gcp.thehlive.com/AJA/03.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-arabya program TV
-https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ALJAZEERA-NOW-FHD_
-https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",DW NEWS
-https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",المشهد TV
-https://fastly.live.brightcove.com/6385343550112/ap-south-1/6313884884001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWR2d3RnLmVncmVzcy5qYXYzemwiLCJhY2NvdW50X2lkIjoiNjMxMzg4NDg4NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MzEzODg0ODg0MDAxIl0sImp0aSI6IjYzODUzNDM1NTAxMTIifQ.OXCUOblTM-ZkjiyDxPav01or3H6GE5cbGOp1qXlLERk/playlist-hls-dvr.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BBC الإخبارية
-https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",al-araby_FHD
-https://live.kwikmotion.com/alaraby1live/alaraby_abr/alaraby1publish/alaraby1_source/chunks.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Al-Ghad NEWS
-https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
-#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Al-Ghad NEWS FHD
-https://eazyvwqssi.erbvr.com/alghadtv/alghadtv_1080p.m3u8?sid=1WIjlOH96ECPgxMuLSyfIQ&bvr_flags=1&bvr_ch=alghadtv&bvr_bw=2500000
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC 1
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC 2
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5075.ts
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC 3
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC 4
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC 5
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC (FM)
-https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC DRAMA FHD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC DRAMA PLUS
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC DRAMA MASR
-
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC BOLLYWOOD
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC BAB AL-HARA-SH
-https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC BAB AL-HARA
-https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MARAYA
-https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC AFLAM
-https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC AD
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/800716.ts
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC AL-JAZEERA-DOC
-https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC OMAN
-https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist_b2700000_t64MTA4MHA=.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MOVIES ACTION
-https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MOVIES 2
-https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MOOD SH
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MASR 1
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MASR 2
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC ACTION SPORTS 
-http://185.9.2.18/chid_378/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC ACTION 
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/17997.ts
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MAX
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/17994.ts
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MAX
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/17994.ts
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC NATURE TIME
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-naturetimeemea-lgfi/playlist.m3u8
-#EXTINF:-1 group-title="روتانا" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",روتانا خليجية
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/142165.ts
-#EXTINF:-1 group-title="روتانا" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",روتانا دراما
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/3215.ts
-#EXTINF:-1 group-title="روتانا" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",روتانا سينما-1
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/106.ts
-#EXTINF:-1 group-title="روتانا" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",روتانا سينما-2
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/107.ts
-#EXTINF:-1 group-title="روتانا" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",روتانا كلاسيك
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/18017.ts
-#EXTINF:-1 group-title="روتانا" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",روتانا كوميدي
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/3216.ts
-#EXTINF:-1 group-title="ART" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ARTأفلام1
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5084.ts
-#EXTINF:-1 group-title="ART" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ARTأفلام2
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5083.ts
-#EXTINF:-1 group-title="ART" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ARTسينما
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5082.ts
-#EXTINF:-1 group-title="ART" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ARTحكايات1
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5081.ts
-#EXTINF:-1 group-title="ART" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ARTحكايات2
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5080.ts
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",JORDAN TV
-https://jrtv-live.ercdn.net/jordanhd/jordanhd_1080p.m3u8?st=kHX5XmVhVm5IYW9Ko7hDHQ&e=1742913716&P=Browser&C=undefinedBrowser&D=Mobile&CT=%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89&CTY=TV%20Channel
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",عمان
-https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الحقيقة الدولية
-https://ghaasiflu.online/alhqeqa/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ROya-jORDAN
-https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",رؤيا (HD)
-https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",المملكة
-https://fastly.live.brightcove.com/6376826200112/eu-central-1/6415809151001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWlod3RhLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNTgwOTE1MTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1ODA5MTUxMDAxIl0sImp0aSI6IjYzNzY4MjYyMDAxMTIifQ.EBaDAQiDkyoRKYIjLROyrZzKFPcftOUxk4ftmhtVsEk/playlist-hls-dvr.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",NOON JO TV FM
-https://samson.streamerr.co:8081/radionoon/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",HAYAT TV (FM)
-https://video2.getstreamhosting.com:19360/8210/8210.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",JORDAN كوميدي
-https://playlist.fasttvcdn.com:443/pl/cc0blorawy1ibohhrupraa/Comedy/playlist/0.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",JORDAN DRAMA
-https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", Jordanأرشيف
-https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", Jordan rotana
-http://45.63.116.205/hls/stream1.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", Jordan tarab
-http://45.63.116.205/hls3/stream1.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",رؤيا كوميدي
-https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/roya-comedy/playlist.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",رؤيا 1080 HD
-https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",رؤيا Kids
-https://playlist.fasttvcdn.com/pl/ptllxjd03j6g9oxxjdfapg/roya-kids/playlist/0.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",FANN STUDIO
-http://45.63.116.205/hls2/stream1.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",YAQEEN STUDIO
-http://45.63.116.205/hls4/stream1.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",سما الاردن
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/67235.ts
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Ain Studio Fm
-https://hls.ainfm.site/app/live/ts:master.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", JORDAN_SPORTS (SD)
-https://jrtv-live.ercdn.net/jordansporthd/jordansporthd_480p.m3u8?st=HJKJkuqCR0C6HXSaxX8QuQ&e=1716228573&P=Browser&C=undefinedBrowser&D=Mobile&CT=%D8%A7%D9%84%D9
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",JORDAN_TV_2
-https://jrtv-live.ercdn.net/learning2/learning2.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",JORDAN_kitchen
-https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
-#EXTINF:-1 group-title="JORDAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AiN RADIO VIEW FHD
-https://hls.ainfm.site/app/live/medialist_7806664055920539159_hls.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",دبي افلام one
-https://dminnvllta.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/chunklist_b1500000.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",دبي زمان
-https://dmiffthftl.cdn.mangomolo.com/dubaizaman/smil:dubaizaman.stream.smil/chunklist_b1700000.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",سما دبي
-https://dmieigthvllta.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/chunklist_b8500000.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", أبوظبي الأولى
-https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiChannel/HLS/index.m3u8
-#EXTINF:-1 group-title="الوثائقية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الشرق الوثائقية 
-https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/asharqdocumentarypublish/asharqdocumentary_source/chunks_dvr.m3u8
-#EXTINF:-1 group-title="الوثائقية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الشرق ديسكفري
-https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/asharqdiscoverypublish/asharqd_source/chunks_dvr.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",عادل إمام
-https://playlist.fasttvcdn.com:443/pl/toa2uuhhygheuly7xtuqrg/adel-imam-movies/playlist/0.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",VOD CINEMA SD
-http://iptv.icsnleb.com:25461/ST/ST/59
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ROTANAخليجيه
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/142165.ts
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Rotanaدراما
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/3215.ts
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ROTANA سينماHD
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/106.ts
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",OSNtvأكشن
-http://199.115.193.116:80/90040798278941/90040798278941/352813
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Rotana aflam+
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/rotana-aflam-plus/master.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",OSN_TV_Family
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221167
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osn_TV-kids
-http://core.itsall.pro:80/megapeer/PQubhxj8KGGKSLPAKS/125449
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osnTVياهلا
-http://199.115.193.116:80/90040798278941/90040798278941/352805
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osnTVياهلا بالعربي
-http://199.115.193.116:80/90040798278941/90040798278941/352806
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osnTVياهلا افلام
-http://199.115.193.116:80/90040798278941/90040798278941/352807
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",CGTN arabic tv
-https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",CGTN documentary_1
-https://mn-nl.mncdn.com/dogusdyg_drone/cgtn/playlist.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",CGTN documentary_2
-https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",polsat_nature
-https://liveovh010.cda.pl/enc104/polsatviasatnaturehdraw/polsatviasatnaturehdraw.mpd
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",mbc الوثائقية
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-naturetimeemea-lgfi/playlist.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",HALA_TV
-https://stream.panet.com/edge/halaTV/playlist.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",توم وجيري 
-http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217388
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Maraya KiDS
-https://live.kwikmotion.com/smckidslive/tjkids1.smil/smckidspublish/tjkids1_source/chunks.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",maraya_Live
-https://live.kwikmotion.com/smcottlive/ott1.smil/smcottpublish/ott1_source/chunks.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Mix Hollywood
-https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ARTأفلام1
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5084.ts
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ARTأفلام2
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5083.ts
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ARTسينما
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5082.ts
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ARTحكايات1
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5081.ts
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ARTحكايات2
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5080.ts
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osnالصفوة
-http://199.115.193.116:80/90040798278941/90040798278941/352824
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osnفن
-http://199.115.193.116:80/90040798278941/90040798278941/352825
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osnاليوم
-http://199.115.193.116:80/90040798278941/90040798278941/352828
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osnمسلسلات
-http://199.115.193.116:80/90040798278941/90040798278941/352830
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osnمسلسلات+2
-http://199.115.193.116:80/90040798278941/90040798278941/352829
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osn_cinema_1
-http://199.115.193.116:80/90040798278941/90040798278941/352827
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",osn_cinema_2
-http://199.115.193.116:80/90040798278941/90040798278941/352826
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",aljaded TV
-http://185.9.2.18/chid_391/mono.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BiG TIME+
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",المستقبل
-https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MTV Lebanon
-https://hms.pfs.gdn/v1/broadcast/mtv/playlist.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",LANA TV
-https://p-ltv.akamaized.net/ltv/ltv.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ADEL - iMAM TV
-https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/adel-imam-movies/playlist/0.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",mama_kids
-http://stv.mediacdn.ru/live/cdn/mama/playlist.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",newflix_TV
-https://newfhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",PNC DRAMA
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/pnc-drama/master.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",RAYA_1_TV
-https://htvmada.mada.ps:4443/raya/index.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Rakuten action
-https://87f2e2e5e7624e3bad85da1ca2ed31a7.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6067/master.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Racuten comedy
-https://9be783d652cd4b099cf63e1dc134c4a3.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6181/master.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", Rakuten drama
-https://968754c2483045c1a9a7f677caec35b6.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6096/master.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", Racuten family
-https://758ee983d61e400381dea6fa8154f4e0.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6227/master.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", TravelXP
-https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",hani_iptv_1
-http://mytv.donvolga.com:8080/ilcorsaronerro_italia/YSWXNyEhxK/22200
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",SHOOF SPORT 1
-https://liveeu-gcp.alkassdigital.net/shooflive/main.m3u8
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",POST_sport_1 (720)
-T
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",SHOOF SPORT 2
-https://liveeu-gcp.alkassdigital.net/shooflive2/main.m3u8
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", SHOOF SPORT 2 (720)
-https://storage.googleapis.com/alkass6-bucket/livestream/shoof2/20251116T090700Z/mux_video_720p_ts/index-1.m3u8
-#EXTINF:-1 group-title="alwan" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الوان سبورت 1
-http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181662.ts
-#EXTINF:-1 group-title="alwan" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الوان سبورت 2
-http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181665.ts
-#EXTINF:-1 group-title="alwan" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الوان سبورت 3
-http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181668.ts
-#EXTINF:-1 group-title="alwan" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الوان سبورت 4
-http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181671.ts
-#EXTINF:-1 group-title="alwan" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الوان سبورت  5
-http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181674.ts
-#EXTINF:-1 group-title="alwan" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الوان سبورت 6
-http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181677.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ستارزبلاي سبورت1
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/4040.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ستارزبلاي  سبورت2
-http://ugeen.live:8080/live/exstormiptv/MhOLoupPK2/4041.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ستارزبلاي سبورت3
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1523.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",mbc sport1
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6051.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",shasha SPORT2
-http://not.hattricktv.mom/live/32432434/32432434/33534.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",shasha SPORT1
-http://not.hattricktv.mom/live/32432434/32432434/33532.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",mbc sport2
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6054.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",mbc sport3
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6057.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",شاشا سبورت2
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6043.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",شاشا سبورت3
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6044.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة 3
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/108715
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", باب الحارة 4
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/108716
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة 5
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/108717
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة 6
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/108718
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة 7
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/108719
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",mbc sport4
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6060.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",mbc sport5
-http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6063.ts
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",alrabia'a_sports+1
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/218737
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",alrabia'a_sports+2
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/218738
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",alrabia'a_sports_1
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/218739
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",alrabia'a_sports_2
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/218740
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",STC SPORT_1
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/235936
-#EXTINF:-1 group-title="test" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",stc sport_2
-http://pro.netmos.ovh:7355/EXMOQNS9Y30998CX0/LKHSB87278DOKCPP/235937
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",mbc kids-3
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",CARTOON-4K_2
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/927719.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Tom and jerry (arabic)
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/926983.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",TOM AND JERRY_1
-http://not.hattricktv.mom/live/32432434/32432434/35075.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",TOM AND JERRY_2
-http://not.hattricktv.mom/live/32432434/32432434/35076.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",cartoon-4k_1
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/927720.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",bein(aya-sport-1)
+#EXTINF:0 CUID="21" tvg-name="BEIN 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN 1
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6284.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ماشا والدب-1
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/714515.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ماشا والدب-2
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/714514.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", ابو ظبي الوثائقية
+#EXTINF:0 CUID="22" tvg-name="BEIN 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN 2
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6285.ts
+#EXTINF:0 CUID="23" tvg-name="BEIN 3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN 3
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6286.ts
+#EXTINF:0 CUID="24" tvg-name="BEIN 4" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN 4
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6287.ts
+#EXTINF:0 CUID="25" tvg-name="BEIN 5" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN 5
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6288.ts
+#EXTINF:0 CUID="26" tvg-name="BEIN 6" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN 6
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6289.ts
+#EXTINF:0 CUID="27" tvg-name="BEIN 7" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN 7
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6290.ts
+#EXTINF:0 CUID="28" tvg-name="BEIN 8" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN 8
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6291.ts
+#EXTINF:0 CUID="29" tvg-name="BEIN 9" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN 9
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6292.ts
+#EXTINF:0 CUID="30" tvg-name="BEIN FTA" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN FTA
+http://mjidiptv.com:1997/live/ouadnouni2/yassine/9626.ts
+#EXTINF:0 CUID="31" tvg-name="BEIN sports NEWS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN sports NEWS
+http://mjidiptv.com:1997/live/ouadnouni2/yassine/9627.ts
+#EXTINF:0 CUID="32" tvg-name="BEIN_SPORT_ENGLISH_1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN_SPORT_ENGLISH_1
+http://supaapp.xyz:8080/462738737337/352672622626/319425
+#EXTINF:0 CUID="33" tvg-name="BEIN_SPORT_ENGLISH_2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN_SPORT_ENGLISH_2
+http://supaapp.xyz:8080/462738737337/352672622626/319426
+#EXTINF:0 CUID="34" tvg-name="BEIN_NEWS-sports" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",BEIN_NEWS-sports
+https://live.kwikmotion.com/bein1live/bein1.smil/bein1publish/bein1_source/chunks.m3u8
+#EXTINF:0 CUID="35" tvg-name="bein_Xtra_1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein",bein_Xtra_1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78806
+#EXTINF:0 CUID="36" tvg-name="bein Global_FHD_FTA" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",bein Global_FHD_FTA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/231677
+#EXTINF:0 CUID="37" tvg-name="Hani sports 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",Hani sports 1
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/9263.ts
+#EXTINF:0 CUID="38" tvg-name="Hani sports 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",Hani sports 2
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/9262.ts
+#EXTINF:0 CUID="39" tvg-name="Hani sports 3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",Hani sports 3
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/9261.ts
+#EXTINF:0 CUID="40" tvg-name="Hani sports 4" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",Hani sports 4
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/9260.ts
+#EXTINF:0 CUID="41" tvg-name="Hani sports 5" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",Hani sports 5
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/9259.ts
+#EXTINF:0 CUID="42" tvg-name="Hani sports 6" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",Hani sports 6
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/9258.ts
+#EXTINF:0 CUID="43" tvg-name="Hani sports 7" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",Hani sports 7
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/9257.ts
+#EXTINF:0 CUID="44" tvg-name="Hani sports 8" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",Hani sports 8
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/9256.ts
+#EXTINF:0 CUID="45" tvg-name="Hani sports 9" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",Hani sports 9
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/31925.ts
+#EXTINF:0 CUID="46" tvg-name="BEIN_English_1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",BEIN_English_1
+http://199.115.193.116/90040798278941/90040798278941/8260
+#EXTINF:0 CUID="47" tvg-name="HANI SPORT English-1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",HANI SPORT English-1
+http://portal5458.com:8080/live/jQe3M4UsqU/3552914751/12554.ts
+#EXTINF:0 CUID="48" tvg-name="(HANI IPTV)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Bein koora",(HANI IPTV)
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/166015
+#EXTINF:0 CUID="374" tvg-name="Hani_sports_1 (hani tv)" group-title="HANI TV",Hani_sports_1 (hani tv)
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/9263.ts
+#EXTINF:0 CUID="73" tvg-name="MAX SPORT 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",MAX SPORT 1
+http://77.46.130.252:99/maxsport1
+#EXTINF:0 CUID="74" tvg-name="MAX SPORT 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",MAX SPORT 2
+http://77.46.130.252:99/maxsport2
+#EXTINF:0 CUID="75" tvg-name="MAX SPORT 3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",MAX SPORT 3
+http://77.46.130.252:99/maxsport3
+#EXTINF:0 CUID="76" tvg-name="MAX SPORT 4" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",MAX SPORT 4
+http://77.46.130.252:99/maxsport4
+#EXTINF:0 CUID="90" tvg-name="PREMIERSPORTS2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",PREMIERSPORTS2
+https://7pal.short.gy/prsport2
+#EXTINF:0 CUID="91" tvg-name="Sky LA LIGA" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Sky LA LIGA
+http://181.78.106.127:9000/play/ca030/index.m3u8
+#EXTINF:0 CUID="92" tvg-name="Sky premier League" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Sky premier League
+https://7pal.short.gy/ssportspl
+#EXTINF:0 CUID="93" tvg-name="polsat sport1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",polsat sport1
+http://45.87.35.12:7054/stream
+#EXTINF:0 CUID="94" tvg-name="polsat sport2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",polsat sport2
+http://45.87.35.12:7036/stream
+#EXTINF:0 CUID="95" tvg-name="polsat sport3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",polsat sport3
+http://45.87.35.12:7053/stream
+#EXTINF:0 CUID="96" tvg-name="polsat sport fight" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",polsat sport fight
+http://45.87.35.12:7062/stream
+#EXTINF:0 CUID="97" tvg-name="Nova sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Nova sport
+http://85.11.144.6:6060/play/a09g/index.m3u8
+#EXTINF:0 CUID="98" tvg-name="Diema sport1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Diema sport1
+http://213.169.39.30:5134
+#EXTINF:0 CUID="99" tvg-name="Diema sport2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Diema sport2
+http://213.169.39.30:5136/
+#EXTINF:0 CUID="100" tvg-name="Diema sport3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Diema sport3
+http://213.169.39.30:5216
+#EXTINF:0 CUID="101" tvg-name="NOVA SPORTS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",NOVA SPORTS
+http://213.169.39.30:5102
+#EXTINF:0 CUID="102" tvg-name="Nova sport 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Nova sport 1
+http://176.116.105.82/Nova_Sport1_HD/index.m3u8
+#EXTINF:0 CUID="103" tvg-name="Nova sport 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Nova sport 2
+http://176.116.105.82/NovaSport2_HD/index.m3u8
+#EXTINF:0 CUID="104" tvg-name="Nova sport 3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Nova sport 3
+http://176.116.105.82/NovaSport3_HD/index.m3u8
+#EXTINF:0 CUID="105" tvg-name="nova sport prime" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",nova sport prime
+http://mitvpro.online:88/M0nxKgtmbcCVeEU/VtOEEafZDownvkv/286526
+#EXTINF:0 CUID="106" tvg-name="Setanta sport1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Setanta sport1
+https://vod.splay.uz/live_splay/original/Setanta1HD/tracks-v1a1/mono.m3u8
+#EXTINF:0 CUID="107" tvg-name="Setanta sport2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Setanta sport2
+https://vod.splay.uz/live_splay/original/Setanta2HD/tracks-v1a1/mono.m3u8
+#EXTINF:0 CUID="108" tvg-name="sport ultimate" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",sport ultimate
+https://s07.watcher.uz/161/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjcwMTc3LCJsb2dpbiI6InR2LTI3MDE3NyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNjUwMjgzMDI3fQ.LadLj4b6plIxTGCWntQQqsQGZ3R9EsvwhaXQd1sur2g%3A15
+#EXTINF:0 CUID="109" tvg-name="Match" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Match
+http://185.46.16.239:8000/Match_TV
+#EXTINF:0 CUID="110" tvg-name="Match sd" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Match sd
+http://tv.tuva.ru:8080/machtv/index.m3u8
+#EXTINF:0 CUID="111" tvg-name="Match HD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",Match HD
+https://bl.video.matchtv.ru/media/playlist/free_d46d0cf1712c0542ec7fd4f0808f600a_hd/17_89756005/1080/e6bef86de8a133cd7b27deb040758a00/4796141934.m3u8
+#EXTINF:0 CUID="112" tvg-name="match 1 HD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",match 1 HD
+http://31.148.48.15/Match_Futbol_1_HD/index.m3u8?token=test
+#EXTINF:0 CUID="113" tvg-name="MATCH 1 SD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",MATCH 1 SD
+http://193.25.8.59:8000/fut
+#EXTINF:0 CUID="114" tvg-name="match 1 sd" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",match 1 sd
+http://185.58.205.1:4022/udp/224.0.91.65:1234
+#EXTINF:0 CUID="115" tvg-name="MATCH 2 HD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",MATCH 2 HD
+http://31.148.48.15/Match_Futbol_2_HD/index.m3u8
+#EXTINF:0 CUID="116" tvg-name="match 2 SD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",match 2 SD
+http://185.58.205.1:4022/udp/224.0.91.66:1234
+#EXTINF:0 CUID="117" tvg-name="MATCH 3 SD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",MATCH 3 SD
+http://193.25.8.59:8000/fut3
+#EXTINF:0 CUID="373" tvg-name="match 3 sd" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",match 3 sd
+http://185.57.68.33:8091/110/playlist.m3u8
+#EXTINF:0 CUID="119" tvg-name="Jordan_sport_HD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Jordan_sport_HD
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd_1080p.m3u8?st=EvPopkmOxsE7TFhcP1oPyw&e=1738843638&P=Browser&C=undefinedBrowser&D=Mobile&CT=
+#EXTINF:0 CUID="302" tvg-name="Thammnya sport 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Thammnya sport 1
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6036.ts
+#EXTINF:0 CUID="303" tvg-name="Thammnya SPORT 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Thammnya SPORT 2
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181612.ts
+#EXTINF:0 CUID="304" tvg-name="Thammnya sport3(720)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Thammnya sport3(720)
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/220686.ts
+#EXTINF:0 CUID="305" tvg-name="SHOOF SPORT 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",SHOOF SPORT 1
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/240758.ts
+#EXTINF:0 CUID="306" tvg-name="SHOOF SPORT 2 (720)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",SHOOF SPORT 2 (720)
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/240759.ts
+#EXTINF:0 CUID="307" tvg-name="الوان سبورت 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",الوان سبورت 1
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181661.ts
+#EXTINF:0 CUID="308" tvg-name="AL-WAN SPORTS 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",AL-WAN SPORTS 2
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181665.ts
+#EXTINF:0 CUID="309" tvg-name="الوان سبورت 3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",الوان سبورت 3
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181667.ts
+#EXTINF:0 CUID="310" tvg-name="الوان سبورت 4" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",الوان سبورت 4
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181670.ts
+#EXTINF:0 CUID="311" tvg-name="الوان سبورت  5" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",الوان سبورت  5
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181673.ts
+#EXTINF:0 CUID="312" tvg-name="الوان سبورت 6" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",الوان سبورت 6
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181676.ts
+#EXTINF:0 CUID="313" tvg-name="StarzPLAY SPORT 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",StarzPLAY SPORT 1
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1518.ts
+#EXTINF:0 CUID="314" tvg-name="StarzPLAY SPORT 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",StarzPLAY SPORT 2
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1522.ts
+#EXTINF:0 CUID="315" tvg-name="StarzPLAY SPORT 3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",StarzPLAY SPORT 3
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1524.ts
+#EXTINF:0 CUID="316" tvg-name="MBC SPORTS 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",MBC SPORTS 1
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/187272.ts
+#EXTINF:0 CUID="317" tvg-name="shasha SPORT 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",shasha SPORT 1
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6048.ts
+#EXTINF:0 CUID="318" tvg-name="shasha SPORT 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",shasha SPORT 2
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6043.ts
+#EXTINF:0 CUID="319" tvg-name="mbc sport2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",mbc sport2
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/187273.ts
+#EXTINF:0 CUID="320" tvg-name="mbc sport3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",mbc sport3
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6057.ts
+#EXTINF:0 CUID="321" tvg-name="شاشا سبورت2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",شاشا سبورت2
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6043.ts
+#EXTINF:0 CUID="322" tvg-name="شاشا سبورت3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",شاشا سبورت3
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6044.ts
+#EXTINF:0 CUID="323" tvg-name="الفجر 5" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",الفجر 5
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/81656.ts
+#EXTINF:0 CUID="324" tvg-name="الفجر 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",الفجر 1
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/81652.ts
+#EXTINF:0 CUID="325" tvg-name="الفجر 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",الفجر 2
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/81653.ts
+#EXTINF:0 CUID="326" tvg-name="الفجر 3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",الفجر 3
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/81654.ts
+#EXTINF:0 CUID="327" tvg-name="الفجر 4" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",الفجر 4
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/81655.ts
+#EXTINF:0 CUID="328" tvg-name="MBC_SPORTS _4" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",MBC_SPORTS _4
+http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/6060.ts
+#EXTINF:0 CUID="329" tvg-name="MBC-sport5" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",MBC-sport5
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/187276.ts
+#EXTINF:0 CUID="330" tvg-name="alrabia'a_sports+1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",alrabia'a_sports+1
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/218737.ts
+#EXTINF:0 CUID="331" tvg-name="alrabia'a_sports1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",alrabia'a_sports1
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/218739.ts
+#EXTINF:0 CUID="332" tvg-name="alrabia'a_sports+2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",alrabia'a_sports+2
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/218738.ts
+#EXTINF:0 CUID="333" tvg-name="ART_sports zAMAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",ART_sports zAMAN
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/231681.ts
+#EXTINF:0 CUID="334" tvg-name="STC SPORT_1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",STC SPORT_1
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/235936.ts
+#EXTINF:0 CUID="335" tvg-name="stc sport_2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",stc sport_2
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/235938.ts
+#EXTINF:0 CUID="49" tvg-name="AD SPORT 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",AD SPORT 1
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/222.ts
+#EXTINF:0 CUID="50" tvg-name="AD SPORT 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",AD SPORT 2
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/223.ts
+#EXTINF:0 CUID="60" tvg-name="onTIME SPORT max" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",onTIME SPORT max
+http://ar.ycncdn.online/live/007000/index.m3u8
+#EXTINF:0 CUID="63" tvg-name="KUWAIT SPORT 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",KUWAIT SPORT 1
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+#EXTINF:0 CUID="64" tvg-name="KUWAIT SPORT 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",KUWAIT SPORT 2
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+#EXTINF:0 CUID="66" tvg-name="JORDAN _SPORT 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",JORDAN _SPORT 2
+https://jrtv-live.ercdn.net/learning2/learning2.m3u8
+#EXTINF:0 CUID="61" tvg-name="OMAN SPORTS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",OMAN SPORTS
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+#EXTINF:0 CUID="68" tvg-name="SPORTS-one-2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",SPORTS-one-2
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
+#EXTINF:0 CUID="69" tvg-name="DD SPORTS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",DD SPORTS
+https://m3u.tvcluboficial.com/free/ReachBot/Kip/312.m3u8
+#EXTINF:0 CUID="70" tvg-name="SPORTS-ONE-1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",SPORTS-ONE-1
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
+#EXTINF:0 CUID="71" tvg-name="FOOTBALL TJ" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",FOOTBALL TJ
+http://185.121.1.163:8083/FootballHD/index.m3u8
+#EXTINF:0 CUID="78" tvg-name="arena_SPORTS p1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",arena_SPORTS p1
+http://newtv.exyutv.info:836/live?cId=124&uid=26&deviceUser=ThDHCuCF1sxaeeWy&devicePass=wBzAHxsXkUcm8Dh6
+#EXTINF:0 CUID="79" tvg-name="arena-sport_p2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",arena-sport_p2
+http://newtv.exyutv.info:836/live?cId=125&uid=26&deviceUser=ThDHCuCF1sxaeeWy&devicePass=wBzAHxsXkUcm8Dh6
+#EXTINF:0 CUID="80" tvg-name="5SPORTS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",5SPORTS
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+#EXTINF:0 CUID="81" tvg-name="5plus_sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",5plus_sport
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTINF:0 CUID="82" tvg-name="5_GOLD_SPORT" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",5_GOLD_SPORT
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:0 CUID="83" tvg-name="5_star_sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",5_star_sport
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:0 CUID="84" tvg-name="5-sports-4K" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",5-sports-4K
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+#EXTINF:0 CUID="51" tvg-name="DUBAI SPORT 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",DUBAI SPORT 2
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/741.ts
+#EXTINF:0 CUID="53" tvg-name="DUBAI SPORT 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",DUBAI SPORT 1
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/194108.ts
+#EXTINF:0 CUID="67" tvg-name="Al-KASS_SPORTS_8" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Al-KASS_SPORTS_8
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/240769.ts
+#EXTINF:0 CUID="62" tvg-name="Maghrib SPORTS1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Maghrib SPORTS1
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/228802.ts
+#EXTINF:0 CUID="65" tvg-name="MAGHRIB_SPORT_2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",MAGHRIB_SPORT_2
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/228803.ts
+#EXTINF:0 CUID="54" tvg-name="MAGHRIB_SPORT_three_3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",MAGHRIB_SPORT_three_3
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/228804.ts
+#EXTINF:0 CUID="56" tvg-name="AL-KASS 3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",AL-KASS 3
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/240761.ts
+#EXTINF:0 CUID="57" tvg-name="AL-KASS 4" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",AL-KASS 4
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/240762.ts
+#EXTINF:0 CUID="58" tvg-name="Al-Kass 5" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Al-Kass 5
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/240765.ts
+#EXTINF:0 CUID="59" tvg-name="AL-KASS 6" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",AL-KASS 6
+http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/240766.ts
+#EXTINF:0 CUID="72" tvg-name="4MATCH" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",4MATCH
+http://141.94.193.53/Match4_HD/index.m3u8
+#EXTINF:0 CUID="77" tvg-name="FiFA + Spain" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",FiFA + Spain
+https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:0 CUID="85" tvg-name="Spiler 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Spiler 1
+http://88.212.7.14/live/spiler1/index.m3u8
+#EXTINF:0 CUID="86" tvg-name="Spiler 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Spiler 2
+http://88.212.7.14/live/spiler2/index.m3u8
+#EXTINF:0 CUID="87" tvg-name="REAL MADRID TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",REAL MADRID TV
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
+#EXTINF:0 CUID="170" tvg-name="AL-Araby-720" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",AL-Araby-720
+https://live.kwikmotion.com/alaraby1live/alaraby_abr/alaraby1publish/alaraby1_720p/chunks.m3u8
+#EXTINF:0 CUID="171" tvg-name="Al-Jazeera FHD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",Al-Jazeera FHD
+https://live-hls-web-aja-fa.thehlive.com/AJA/01.m3u8
+#EXTINF:0 CUID="172" tvg-name="الجزيرة مباشر" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",الجزيرة مباشر
+https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
+#EXTINF:0 CUID="173" tvg-name="العربية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",العربية
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8
+#EXTINF:0 CUID="174" tvg-name="سكاي نيوز" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",سكاي نيوز
+https://stream.skynewsarabia.com/hls/sna.m3u8
+#EXTINF:0 CUID="175" tvg-name="العربية الحدث" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",العربية الحدث
+http://av.alarabiya.net/alarabiapublish/alhadath_720p/playlist.m3u8
+#EXTINF:0 CUID="176" tvg-name="i24NEWS ARABIC" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",i24NEWS ARABIC
+https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:0 CUID="177" tvg-name="AL-arabya program TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",AL-arabya program TV
+https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
+#EXTINF:0 CUID="178" tvg-name="AL-JAZEERA-NOW-FHD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",AL-JAZEERA-NOW-FHD
+https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
+#EXTINF:0 CUID="179" tvg-name="DW NEWS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",DW NEWS
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+#EXTINF:0 CUID="180" tvg-name="المشهد TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",المشهد TV
+https://fastly.live.brightcove.com/6385343550112/ap-south-1/6313884884001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWR2d3RnLmVncmVzcy5qYXYzemwiLCJhY2NvdW50X2lkIjoiNjMxMzg4NDg4NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MzEzODg0ODg0MDAxIl0sImp0aSI6IjYzODUzNDM1NTAxMTIifQ.OXCUOblTM-ZkjiyDxPav01or3H6GE5cbGOp1qXlLERk/playlist-hls-dvr.m3u8
+#EXTINF:0 CUID="181" tvg-name="BBC الإخبارية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",BBC الإخبارية
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
+#EXTINF:0 CUID="182" tvg-name="al-araby_FHD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",al-araby_FHD
+https://live.kwikmotion.com/alaraby1live/alaraby_abr/alaraby1publish/alaraby1_source/chunks.m3u8
+#EXTINF:0 CUID="183" tvg-name="Al-Ghad NEWS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",Al-Ghad NEWS
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+#EXTINF:0 CUID="184" tvg-name="Al-Ghad NEWS FHD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",Al-Ghad NEWS FHD
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv_1080p.m3u8?sid=1WIjlOH96ECPgxMuLSyfIQ&bvr_flags=1&bvr_ch=alghadtv&bvr_bw=2500000
+#EXTINF:0 CUID="88" tvg-name="MAKKAN NEWS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",MAKKAN NEWS
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
+#EXTINF:0 CUID="185" tvg-name="MBC 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
+#EXTINF:0 CUID="186" tvg-name="MBC 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC 2
+http://185.9.2.18/chid_375/index.m3u8
+#EXTINF:0 CUID="187" tvg-name="MBC 3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC 3
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:0 CUID="188" tvg-name="MBC 4" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC 4
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:0 CUID="189" tvg-name="MBC 5" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:0 CUID="190" tvg-name="MBC (FM)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC (FM)
+https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
+#EXTINF:0 CUID="191" tvg-name="MBC DRAMA FHD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC DRAMA FHD
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+#EXTINF:0 CUID="192" tvg-name="MBC DRAMA PLUS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC DRAMA PLUS
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+#EXTINF:0 CUID="193" tvg-name="MBC DRAMA MASR" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC DRAMA MASR
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:0 CUID="194" tvg-name="MBC BOLLYWOOD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC BOLLYWOOD
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:0 CUID="195" tvg-name="MBC BAB AL-HARA-SH" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC BAB AL-HARA-SH
+https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
+#EXTINF:0 CUID="196" tvg-name="MBC BAB AL-HARA" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC BAB AL-HARA
+https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
+#EXTINF:0 CUID="197" tvg-name="MBC MARAYA" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC MARAYA
+https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
+#EXTINF:0 CUID="198" tvg-name="MBC AFLAM" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC AFLAM
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+#EXTINF:0 CUID="199" tvg-name="MBC AD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC AD
 http://my98858.site:2095/live/893963693051/bHksg68fWnri8/800716.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", مسلسل العربجي
-http://my98858.site:2095/live/893963693051/bHksg68fWnri8/364621.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",كارتون عربي
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5018.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",كراميش
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/17900.ts
-#EXTINF:-1 group-title="aya TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",طيور الجنة
-http://mjidiptv.com:1997/live/ouadnouni2/yassine/5012.ts
-#EXTINF:-1 group-title="aya AFLAM" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", رمضان مبروك ابو العلمين
-https://shoofmax.b-cdn.net/ramadan-mabrouk/720p/index.m3u8
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",حارة القبة
+#EXTINF:0 CUID="200" tvg-name="MBC AL-JAZEERA-DOC" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC AL-JAZEERA-DOC
+https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
+#EXTINF:0 CUID="201" tvg-name="MBC OMAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC OMAN
+https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist_b2700000_t64MTA4MHA=.m3u8
+#EXTINF:0 CUID="202" tvg-name="MBC MOVIES ACTION" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC MOVIES ACTION
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+#EXTINF:0 CUID="203" tvg-name="MBC MOVIES 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC MOVIES 2
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+#EXTINF:0 CUID="204" tvg-name="MBC MOOD SH" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC MOOD SH
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
+#EXTINF:0 CUID="205" tvg-name="MBC MASR 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC MASR 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:0 CUID="206" tvg-name="MBC MASR 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC MASR 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:0 CUID="207" tvg-name="MBC ACTION SPORTS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC ACTION SPORTS
+http://185.9.2.18/chid_378/index.m3u8
+#EXTINF:0 CUID="208" tvg-name="MBC ACTION" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC ACTION
+http://185.9.2.18/chid_378/index.m3u8
+#EXTINF:0 CUID="209" tvg-name="MBC MAX" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC MAX
+http://185.9.2.18/chid_379/index.m3u8
+#EXTINF:0 CUID="210" tvg-name="MBC MAX" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC MAX
+http://185.9.2.18/chid_379/index.m3u8
+#EXTINF:0 CUID="211" tvg-name="MBC NATURE TIME" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="MBC PACKAGE",MBC NATURE TIME
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-naturetimeemea-lgfi/playlist.m3u8
+#EXTINF:0 CUID="212" tvg-name="روتانا خليجية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ROTANA",روتانا خليجية
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/269.ts
+#EXTINF:0 CUID="213" tvg-name="روتانا دراما" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ROTANA",روتانا دراما
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/491.ts
+#EXTINF:0 CUID="214" tvg-name="روتانا سينما-1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ROTANA",روتانا سينما-1
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/65.ts
+#EXTINF:0 CUID="215" tvg-name="روتانا سينما-2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ROTANA",روتانا سينما-2
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/40866.ts
+#EXTINF:0 CUID="216" tvg-name="روتانا كلاسيك" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ROTANA",روتانا كلاسيك
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/66.ts
+#EXTINF:0 CUID="217" tvg-name="روتانا كوميدي" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ROTANA",روتانا كوميدي
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/6128.ts
+#EXTINF:0 CUID="218" tvg-name="ARTأفلام1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ART",ARTأفلام1
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/79.ts
+#EXTINF:0 CUID="219" tvg-name="ARTأفلام2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ART",ARTأفلام2
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/80.ts
+#EXTINF:0 CUID="220" tvg-name="ARTسينما" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ART",ARTسينما
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/81.ts
+#EXTINF:0 CUID="221" tvg-name="ARTحكايات1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ART",ARTحكايات1
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/82.ts
+#EXTINF:0 CUID="222" tvg-name="ARTحكايات2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="ART",ARTحكايات2
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/764.ts
+#EXTINF:0 CUID="223" tvg-name="JORDAN TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",JORDAN TV
+https://jrtv-live.ercdn.net/jordanhd/jordanhd_1080p.m3u8?st=kHX5XmVhVm5IYW9Ko7hDHQ&e=1742913716&P=Browser&C=undefinedBrowser&D=Mobile&CT=%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89&CTY=TV%20Channel
+#EXTINF:0 CUID="224" tvg-name="عمان" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",عمان
+https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
+#EXTINF:0 CUID="225" tvg-name="الحقيقة الدولية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",الحقيقة الدولية
+https://ghaasiflu.online/alhqeqa/tracks-v1a1/mono.m3u8
+#EXTINF:0 CUID="226" tvg-name="ROya Jordan" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",ROya Jordan
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/3104.ts
+#EXTINF:0 CUID="227" tvg-name="رؤيا (HD)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",رؤيا (HD)
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/3104.ts
+#EXTINF:0 CUID="228" tvg-name="المملكة" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",المملكة
+https://fastly.live.brightcove.com/6376826200112/eu-central-1/6415809151001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWlod3RhLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNTgwOTE1MTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1ODA5MTUxMDAxIl0sImp0aSI6IjYzNzY4MjYyMDAxMTIifQ.EBaDAQiDkyoRKYIjLROyrZzKFPcftOUxk4ftmhtVsEk/playlist-hls-dvr.m3u8
+#EXTINF:0 CUID="229" tvg-name="NOON JO TV FM" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",NOON JO TV FM
+https://samson.streamerr.co:8081/radionoon/tracks-v1a1/mono.m3u8
+#EXTINF:0 CUID="230" tvg-name="HAYAT TV (FM)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",HAYAT TV (FM)
+https://video2.getstreamhosting.com:19360/8210/8210.m3u8
+#EXTINF:0 CUID="231" tvg-name="JORDAN كوميدي" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",JORDAN كوميدي
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist/0.m3u8
+#EXTINF:0 CUID="232" tvg-name="JORDAN DRAMA" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",JORDAN DRAMA
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
+#EXTINF:0 CUID="233" tvg-name="Jordanأرشيف" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",Jordanأرشيف
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8?checkedby:iptvcat.com
+#EXTINF:0 CUID="234" tvg-name="Jordan rotana" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",Jordan rotana
+http://45.63.116.205/hls/stream1.m3u8?checkedby:iptvcat.com
+#EXTINF:0 CUID="235" tvg-name="Jordan tarab" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",Jordan tarab
+http://45.63.116.205/hls3/stream1.m3u8?checkedby:iptvcat.com
+#EXTINF:0 CUID="236" tvg-name="رؤيا كوميدي" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",رؤيا كوميدي
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/roya-comedy/playlist.m3u8?checkedby:iptvcat.com
+#EXTINF:0 CUID="237" tvg-name="رؤيا 1080 HD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",رؤيا 1080 HD
+http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/3104.ts
+#EXTINF:0 CUID="238" tvg-name="رؤيا Kids" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",رؤيا Kids
+https://playlist.fasttvcdn.com/pl/ptllxjd03j6g9oxxjdfapg/roya-kids/playlist/0.m3u8
+#EXTINF:0 CUID="239" tvg-name="FANN STUDIO" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",FANN STUDIO
+http://45.63.116.205/hls2/stream1.m3u8
+#EXTINF:0 CUID="240" tvg-name="YAQEEN STUDIO" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",YAQEEN STUDIO
+http://45.63.116.205/hls4/stream1.m3u8
+#EXTINF:0 CUID="241" tvg-name="سما الاردن" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",سما الاردن
+http://my98858.site:2095/live/893963693051/bHksg68fWnri8/67235.ts
+#EXTINF:0 CUID="242" tvg-name="Ain Studio Fm" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",Ain Studio Fm
+https://hls.ainfm.site/app/live/ts:master.m3u8
+#EXTINF:0 CUID="243" tvg-name="JORDAN_SPORTS (SD)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",JORDAN_SPORTS (SD)
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd_480p.m3u8?st=HJKJkuqCR0C6HXSaxX8QuQ&e=1716228573&P=Browser&C=undefinedBrowser&D=Mobile&CT=%D8%A7%D9%84%D9
+#EXTINF:0 CUID="244" tvg-name="JORDAN_TV_2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",JORDAN_TV_2
+https://jrtv-live.ercdn.net/learning2/learning2.m3u8
+#EXTINF:0 CUID="245" tvg-name="JORDAN_kitchen" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",JORDAN_kitchen
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
+#EXTINF:0 CUID="246" tvg-name="AiN RADIO VIEW FHD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",AiN RADIO VIEW FHD
+https://hls.ainfm.site/app/live/medialist_7806664055920539159_hls.m3u8
+#EXTINF:0 CUID="89" tvg-name="HALA LONDON" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="JORDAN",HALA LONDON
+https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
+#EXTINF:0 CUID="300" tvg-name="الشرق الوثائقية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Documentary",الشرق الوثائقية
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/asharqdocumentarypublish/asharqdocumentary_source/chunks_dvr.m3u8
+#EXTINF:0 CUID="301" tvg-name="الشرق ديسكفري" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="Documentary",الشرق ديسكفري
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/asharqdiscoverypublish/asharqd_source/chunks_dvr.m3u8
+#EXTINF:0 CUID="351" tvg-name="حارة القبة" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",حارة القبة
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1445.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", العربجي
+#EXTINF:0 CUID="352" tvg-name="العربجي" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",العربجي
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1420.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",ليالي الصالحيه
+#EXTINF:0 CUID="353" tvg-name="ليالي الصالحيه" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",ليالي الصالحيه
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1619.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الو جميل وهنا
+#EXTINF:0 CUID="354" tvg-name="الو جميل وهنا" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",الو جميل وهنا
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1726.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",عطر الشام1
+#EXTINF:0 CUID="355" tvg-name="عطر الشام1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",عطر الشام1
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1642.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",عطر الشام2
+#EXTINF:0 CUID="356" tvg-name="عطر الشام2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",عطر الشام2
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1051.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",عطر الشام3
+#EXTINF:0 CUID="357" tvg-name="عطر الشام3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",عطر الشام3
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1034.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", عطر الشام4
+#EXTINF:0 CUID="358" tvg-name="عطر الشام4" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",عطر الشام4
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1643.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الغريبة الفلسطينية
+#EXTINF:0 CUID="359" tvg-name="الغريبة الفلسطينية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",الغريبة الفلسطينية
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1597.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",عادل امام
+#EXTINF:0 CUID="360" tvg-name="عادل امام" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",عادل امام
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1507.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",مرايا توم وجيري
+#EXTINF:0 CUID="361" tvg-name="مرايا توم وجيري" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",مرايا توم وجيري
 https://live.kwikmotion.com/smckidslive/tjkids1.smil/smckidspublish/tjkids1_source/chunks.m3u8
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة 1
+#EXTINF:0 CUID="362" tvg-name="باب الحارة 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",باب الحارة 1
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1609.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة 2
+#EXTINF:0 CUID="363" tvg-name="باب الحارة 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",باب الحارة 2
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1610.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة 3
+#EXTINF:0 CUID="364" tvg-name="باب الحارة 3" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",باب الحارة 3
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1428.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg", باب الحارة 4
+#EXTINF:0 CUID="365" tvg-name="باب الحارة 4" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",باب الحارة 4
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1429.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة 5
+#EXTINF:0 CUID="366" tvg-name="باب الحارة 5" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",باب الحارة 5
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1430.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة 6
+#EXTINF:0 CUID="367" tvg-name="باب الحارة 6" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",باب الحارة 6
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1431.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة 7
+#EXTINF:0 CUID="368" tvg-name="باب الحارة 7" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",باب الحارة 7
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1432.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة8
+#EXTINF:0 CUID="369" tvg-name="باب الحارة8" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",باب الحارة8
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1433.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",باب الحارة9
+#EXTINF:0 CUID="370" tvg-name="باب الحارة9" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",باب الحارة9
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1434.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",حارة القبة
+#EXTINF:0 CUID="371" tvg-name="حارة القبة" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",حارة القبة
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1445.ts
-#EXTINF:-1 group-title="مسلسلات اية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",عصر الجنون
+#EXTINF:0 CUID="372" tvg-name="عصر الجنون" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="مسلسلات اية",عصر الجنون
 http://maxprogo.com:8080/live/zeinloacl/Jyr9VDQczM/1684.ts

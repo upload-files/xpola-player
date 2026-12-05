@@ -97,6 +97,10 @@ http://portal5458.com:8080/live/jQe3M4UsqU/3552914751/12554.ts
 http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/166015
 #EXTINF:0 CUID="374" tvg-name="Hani_sports_1 (hani tv)" group-title="HANI TV",Hani_sports_1 (hani tv)
 http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/9263.ts
+#EXTINF:0 CUID="374" tvg-name="Hani_sports_1 (hani tv)" group-title="HANI TV", REAL MADRID - SHASHA
+https://213368-castr.akamaized.net/65bdf582e043b56b0868a081/live_f9263810514911f186a0752ee758b37c/tracks-v2a1/rewind-1800.ts.m3u8
+#EXTINF:0 CUID="374" tvg-name="Hani_sports_1 (hani tv)" group-title="HANI TV",CCTV FOOTBALL 
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 #EXTINF:0 CUID="73" tvg-name="MAX SPORT 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",MAX SPORT 1
 http://77.46.130.252:99/maxsport1
 #EXTINF:0 CUID="74" tvg-name="MAX SPORT 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",MAX SPORT 2

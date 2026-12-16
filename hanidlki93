@@ -32,7 +32,7 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8?che
 #EXTINF:0 CUID="16" tvg-name="مكة" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",مكة
 https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
 #EXTINF:0 CUID="17" tvg-name="السنة النبوية (FM)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",السنة النبوية (FM)
-https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
+http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
 #EXTINF:0 CUID="18" tvg-name="سورة البقرة" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",سورة البقرة
 https://server8.mp3quran.net/frs_a/002.mp3
 #EXTINF:0 CUID="19" tvg-name="AL-MAJID Quran kareem" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الإسلاميات",AL-MAJID Quran kareem
@@ -121,6 +121,26 @@ https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
 https://hls.ainfm.site/app/live/medialist_7806664055920539159_hls.m3u8
 #EXTINF:0 CUID="89" tvg-name="HALA LONDON" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الاردن",HALA LONDON
 https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
+#EXTINF:-1 group-title="الكأس" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KAAS1
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
+#EXTINF:-1 group-title="الكأس" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KAAS2
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
+#EXTINF:-1 group-title="الكأس" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KAAS3
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
+#EXTINF:-1 group-title="الكأس" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KAAS4
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
+#EXTINF:-1 group-title="الكأس" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KAAS5
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
+#EXTINF:-1 group-title="الكأس" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KAAS6
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
+#EXTINF:-1 group-title="الكأس" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KAAS7
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
+#EXTINF:-1 group-title="الكأس" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KAAS8
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
+#EXTINF:-1 group-title="الكأس" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KAAS SHOOF 1
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
+#EXTINF:-1 group-title="الكأس" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KAAS SHOOF 2
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
 #EXTINF:0 CUID="185" tvg-name="MBC 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC 1
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
 #EXTINF:0 CUID="186" tvg-name="MBC 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC 2
@@ -147,11 +167,12 @@ https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
 #EXTINF:0 CUID="198" tvg-name="MBC AFLAM" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC AFLAM
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
-#EXTINF:0 CUID="199" tvg-name="MBC AD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC AD
+#EXTINF:0 CUID="199" tvg-name="MBC AD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الوثائقية",National Geographic
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 http://my98858.site:2095/live/893963693051/bHksg68fWnri8/800716.ts
-#EXTINF:0 CUID="201" tvg-name="MBC OMAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC OMAN
+#EXTINF:0 CUID="201" tvg-name="MBC OMAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الوثائقية",OMAN documentary
 https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist_b2700000_t64MTA4MHA=.m3u8
-#EXTINF:0 CUID="200" tvg-name="MBC AL-JAZEERA-DOC" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC AL-JAZEERA-DOC
+#EXTINF:0 CUID="200" tvg-name="MBC AL-JAZEERA-DOC" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الوثائقية",AL-JAZEERA Documentary
 https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
 #EXTINF:0 CUID="202" tvg-name="MBC MOVIES ACTION" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC MOVIES ACTION
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
@@ -168,12 +189,12 @@ http://185.9.2.18/chid_378/index.m3u8
 #EXTINF:0 CUID="208" tvg-name="MBC ACTION" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC ACTION
 http://185.9.2.18/chid_378/index.m3u8
 #EXTINF:0 CUID="209" tvg-name="MBC MAX" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC MAX
-http://185.9.2.18/chid_379/index.m3u8
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 #EXTINF:0 CUID="210" tvg-name="MBC MAX" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC MAX
 http://185.9.2.18/chid_379/index.m3u8
 #EXTINF:0 CUID="194" tvg-name="MBC BOLLYWOOD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC BOLLYWOOD
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:0 CUID="211" tvg-name="MBC NATURE TIME" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="باقة إم بي سي",MBC NATURE TIME
+#EXTINF:0 CUID="211" tvg-name="MBC NATURE TIME" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الوثائقية",MBC NATURE TIME
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-naturetimeemea-lgfi/playlist.m3u8
 #EXTINF:0 CUID="119" tvg-name="Jordan_sport_HD" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Jordan_sport_HD
 https://jrtv-live.ercdn.net/jordansporthd/jordansporthd_1080p.m3u8?st=EvPopkmOxsE7TFhcP1oPyw&e=1738843638&P=Browser&C=undefinedBrowser&D=Mobile&CT=

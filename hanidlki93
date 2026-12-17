@@ -71,6 +71,8 @@ https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv_1080p.m3u8?sid=1WIjlOH96ECPgxMuLSyfIQ&bvr_flags=1&bvr_ch=alghadtv&bvr_bw=2500000
 #EXTINF:0 CUID="88" tvg-name="MAKKAN NEWS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الأخبار",MAKKAN NEWS
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="الأخبار" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",عالم الجزيرة
+https://amg00222-amg00222c5-amgplt0797.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00222-amg00222c5-amgplt0797/cb7e3e4f7b726f8f929e376cd5f94aa58f00618b0237853f3ba255c67f92170c81b6a0c7be1fcdf96de24094385631004262d519ce647d9e803fe05a240d4920d8c7eb2fc9981602a285506e75a32f1f54ee7c508979073decdc2e2ab66ee1375143a55d3f1b63dce649ea304bd5f14acb237cecf88f1a6039455a9c5a43e6a64ebb84993938a470b1ed4513c03f32b2d11996cd0cddd59618c71cd869f50a9d8283d3914fdfd38e62ac5eac6447007328cdce2ccb8970b9d893653cdc4229401f47efecc6ad1972d5110118faae9bbd64a94799c423d83936f651c949d57d8b3ffa0aeae34ba3f8ed8c12473af6c2093b55ca83a18ee87b3abe1493c88ff75f5ebac3432234a307d926387699f9df0d94c667f3dc408cb2684756aaf6449f8efc87e1a4ff29f6449a9d88f254434a704a058353b09f1fb443b05da6da1633484c4da39750ca92832e5a0b4e829310d71c0ba9daf9e0b56f6b902d713de964ca15107ec0462e16a53aee8d726d852c0b9f3038e95966d612b2bb23f8e8d7ec103efa8d961baa39baef73b89a03ad7e725812a3cd225e48490fb984013a357bd04cf0d6908e1d6101e8e483f9c4432a755a7d335cb9cb8d00f31e37466774eb7c64065e1f059205d81bb06a2b211db9d557316b0ee1273224e7dd5f173a3ed6a0b5f07787dd09f4e08def84bdccc5f4a92212256c04f2a58458b21946737b53baa205297c66774df09cc5e998cf3b80cc24e2146b1a76ddab57600756616c039fd0398305a29e12ad948a599dbacd30508c30a74e25abe4fe5fabb9cf931f42c4fb1a4836cc9330d33a6de607c4278de575da9b5c125369131f8cdd02bf1792f7aeea07d66ca146087baa5fbe9fe8bc9f2660e283593a3c071a433102360f04aad5d8614f2ab9e569b613beba00fd0c016b7f6ad180095283a8441d9a346c69eaf598dce3995562a7049354c76411a95e095c839d6c90fbc09bd7887b5b12d6baaa0ed78c8783c5dacf664e03633e9ecb3c042089c69171e80d147bf8f1dabd692d7ef8adc2c0ffcb71f3e8/171/1920x1080_4300000/index.m3u8
 #EXTINF:0 CUID="223" tvg-name="JORDAN TV" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الاردن",JORDAN TV
 https://jrtv-live.ercdn.net/jordanhd/jordanhd_1080p.m3u8?st=kHX5XmVhVm5IYW9Ko7hDHQ&e=1742913716&P=Browser&C=undefinedBrowser&D=Mobile&CT=%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89&CTY=TV%20Channel
 #EXTINF:0 CUID="224" tvg-name="عمان" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الاردن",عمان
@@ -562,3 +564,15 @@ http://185.58.205.1:4022/udp/224.0.91.66:1234
 http://193.25.8.59:8000/fut3
 #EXTINF:0 CUID="373" tvg-name="match 3 sd" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="sport",match 3 sd
 http://185.57.68.33:8091/110/playlist.m3u8
+#EXTINF:-1 group-title="TEST" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BE1
+https://cen6.centerspeednet.cfd/pages/zcnjiukkbkcp/index.html
+#EXTINF:-1 group-title="TEST" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الدوري السعودي
+https://sup14.superfastnet.cyou/thmanyah/aipsqivsgnwm/index.html
+#EXTINF:-1 group-title="TEST" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BE_2TEST_HANI_TV
+https://sup7.superspeednet.cfd/pages/wnvmizohovqz/index.html
+#EXTINF:-1 group-title="TEST" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BE3
+https://fas20.fastsuperai.cfd/pages/xuvydoyxcsoc/index.html
+#EXTINF:-1 group-title="TEST" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BE4
+https://fas20.fastsuperai.cfd/pages/xuvydoyxcsoc/index.html
+#EXTINF:-1 group-title="TEST" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",SHASHA الدوري الايطالي
+https://api12.apiforwebapps.online/mirsp/jgknzpnnxkbo/index.html

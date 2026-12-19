@@ -1,0 +1,6 @@
+#EXTINF:-1 group-title="راديو" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",مكانFM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3
+#EXTINF:-1 group-title="راديو" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",الناسFM
+https://live1.nasapp.net/nas/live_audio.m3u8
+#EXTINF:-1 group-title="راديو" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",مكانTV
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8

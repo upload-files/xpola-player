@@ -210,7 +210,7 @@ http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/220686.t
 http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/240758.ts
 #EXTINF:0 CUID="306" tvg-name="SHOOF SPORT 2 (720)" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",SHOOF SPORT 2 (720)
 http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/240759.ts
-#EXTINF:0 CUID="307" tvg-name="الوان سبورت 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الوان 1سبورت",الوان سبورت
+#EXTINF:0 CUID="307" tvg-name="الوان سبورت 1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الوان سبورت",الوان سبورت
 http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181661.ts
 #EXTINF:0 CUID="308" tvg-name="الوان سبورت 2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الوان سبورت",الوان سبورت 2 
 http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181665.ts
@@ -262,7 +262,7 @@ http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/218737.t
 http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/218739.ts
 #EXTINF:0 CUID="332" tvg-name="alrabia'a_sports+2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الدوري الايطالي",alrabia'a_sports+2
 http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/218738.ts
-#EXTINF:0 CUID="333" tvg-name="ART SPORTS ZAMAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",ART_sports zAMAN
+#EXTINF:0 CUID="333" tvg-name="ART SPORTS ZAMAN" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",Art Sports Zaman
 http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/231681.ts
 #EXTINF:0 CUID="334" tvg-name="STC SPORT_1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",STC SPORT_1
 http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/235936.ts
@@ -288,12 +288,12 @@ https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 https://m3u.tvcluboficial.com/free/ReachBot/Kip/312.m3u8
 #EXTINF:0 CUID="70" tvg-name="SPORTS-ONE-1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",SPORTS-ONE-1
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
-#EXTINF:0 CUID="79" tvg-name="arena-sport_p2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",arena-sport_p2
-http://newtv.exyutv.info:836/live?cId=125&uid=26&deviceUser=ThDHCuCF1sxaeeWy&devicePass=wBzAHxsXkUcm8Dh6
+#EXTINF:0 CUID="79" tvg-name="arena-sport_p2" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",sport 1
+http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
 #EXTINF:0 CUID="71" tvg-name="FOOTBALL TJ" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",FOOTBALL TJ
 http://185.121.1.163:8083/FootballHD/index.m3u8
-#EXTINF:0 CUID="78" tvg-name="arena_SPORTS p1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",arena_SPORTS p1
-http://newtv.exyutv.info:836/live?cId=124&uid=26&deviceUser=ThDHCuCF1sxaeeWy&devicePass=wBzAHxsXkUcm8Dh6
+#EXTINF:0 CUID="78" tvg-name="arena_SPORTS p1" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",SPORTS 2
+http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
 #EXTINF:0 CUID="80" tvg-name="5SPORTS" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",5SPORTS
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
 #EXTINF:0 CUID="81" tvg-name="5plus_sport" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg" group-title="الرياضية",5plus_sport
